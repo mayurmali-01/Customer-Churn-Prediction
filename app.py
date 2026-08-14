@@ -18,9 +18,9 @@ st.set_page_config(
 # Load Model Files
 # ---------------------------------------------------
 
-model = joblib.load("logistic_regression_model.pkl")
-scaler = joblib.load("scaler.pkl")
-feature_columns = joblib.load("feature_columns.pkl")
+model = joblib.load("Models/logistic_regression_model.pkl")
+scaler = joblib.load("Models/scaler.pkl")
+feature_columns = joblib.load("Models/feature_columns.pkl")
 
 
 # ---------------------------------------------------
